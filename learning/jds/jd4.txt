@@ -1,0 +1,34 @@
+# Junior AI Engineer
+
+**Company:** NeuralStack AI  
+**Position:** AI Engineer  
+**Location:** Hyderabad, India  
+**Experience:** 1–2 years
+
+### Job Description
+We are looking for an AI Engineer interested in developing AI-powered applications using Large Language Models, Retrieval-Augmented Generation, and Python.
+
+### Must-Have Skills
+- 1–2 years of software development experience.
+- Strong knowledge of Python.
+- Experience with FastAPI.
+- Understanding of Large Language Models (LLMs).
+- Familiarity with prompt engineering.
+- Understanding of RAG architecture.
+- Knowledge of vector databases.
+- Experience working with REST APIs.
+- Basic knowledge of SQL databases.
+
+### Nice-to-Have Skills
+- Experience with LangChain or LlamaIndex.
+- Familiarity with ChromaDB or Pinecone.
+- Experience with Gemini or OpenAI APIs.
+- Knowledge of embeddings and semantic search.
+- Familiarity with Docker and AWS.
+
+### Responsibilities
+- Develop LLM-powered applications.
+- Build document-processing and RAG pipelines.
+- Integrate AI models into existing applications.
+- Develop backend services using FastAPI.
+- Evaluate AI-generated responses and improve accuracy.

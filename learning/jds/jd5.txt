@@ -1,0 +1,34 @@
+# Full Stack AI Developer
+
+**Company:** FutureTech Labs  
+**Position:** Full Stack AI Developer  
+**Location:** Remote, India  
+**Experience:** 1–2 years
+
+### Job Description
+FutureTech Labs is looking for a Full Stack AI Developer to build intelligent web applications by combining modern frontend technologies with Python-based backend services and AI integrations.
+
+### Must-Have Skills
+- 1–2 years of software development experience.
+- Strong knowledge of React.js and TypeScript.
+- Experience with Python and FastAPI.
+- Knowledge of MySQL or PostgreSQL.
+- Experience building REST APIs.
+- Understanding of LLM APIs and prompt engineering.
+- Knowledge of Pydantic.
+- Understanding of authentication and authorization.
+
+### Nice-to-Have Skills
+- Experience with LangChain.
+- Knowledge of RAG and vector databases.
+- Familiarity with ChromaDB.
+- Experience with Gemini API or OpenAI API.
+- Knowledge of Docker and cloud deployment.
+- Familiarity with Next.js.
+
+### Responsibilities
+- Build full-stack web applications.
+- Integrate AI capabilities into existing products.
+- Develop document-processing and AI automation workflows.
+- Design and maintain database structures.
+- Collaborate with product and engineering teams.

@@ -1,0 +1,33 @@
+# Full Stack Developer
+
+**Company:** InnovateX Technologies  
+**Position:** Full Stack Developer  
+**Location:** Bangalore, India  
+**Experience:** 1–2 years
+
+### Job Description
+We are hiring a Full Stack Developer to build modern web applications using React.js on the frontend and Python FastAPI on the backend.
+
+### Must-Have Skills
+- 1–2 years of full-stack development experience.
+- Strong knowledge of React.js and TypeScript.
+- Experience with Python programming.
+- Hands-on experience with FastAPI.
+- Knowledge of MySQL and database design.
+- Experience building and consuming REST APIs.
+- Understanding of authentication and JWT.
+- Familiarity with Git.
+
+### Nice-to-Have Skills
+- Knowledge of SQLAlchemy.
+- Experience with Docker and containerization.
+- Familiarity with AWS.
+- Knowledge of Redis.
+- Understanding of CI/CD pipelines.
+
+### Responsibilities
+- Develop frontend and backend features.
+- Build and maintain REST APIs.
+- Design and optimize database queries.
+- Implement authentication and authorization.
+- Debug and improve application performance.

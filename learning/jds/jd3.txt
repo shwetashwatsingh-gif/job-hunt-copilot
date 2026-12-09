@@ -1,0 +1,33 @@
+# Python Backend Developer
+
+**Company:** CloudMatrix Systems  
+**Position:** Python Backend Developer  
+**Location:** Pune, India  
+**Experience:** 1–2 years
+
+### Job Description
+We are looking for a Python Backend Developer to develop scalable backend services and APIs for our enterprise applications.
+
+### Must-Have Skills
+- 1–2 years of Python development experience.
+- Strong knowledge of Python fundamentals.
+- Hands-on experience with FastAPI or Flask.
+- Knowledge of MySQL or PostgreSQL.
+- Understanding of REST API development.
+- Experience with Pydantic and SQLAlchemy.
+- Knowledge of JWT authentication.
+- Understanding of database relationships and SQL queries.
+
+### Nice-to-Have Skills
+- Experience with Docker.
+- Familiarity with Redis and Celery.
+- Knowledge of AWS or Azure.
+- Experience with asynchronous programming.
+- Familiarity with pytest.
+
+### Responsibilities
+- Develop backend APIs using Python.
+- Implement database models and business logic.
+- Optimize API performance.
+- Write reusable and maintainable code.
+- Collaborate with frontend developers.

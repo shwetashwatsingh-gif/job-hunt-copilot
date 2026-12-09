@@ -1,0 +1,30 @@
+# Frontend Developer
+
+**Company:** TechNova Solutions  
+**Position:** Frontend Developer  
+**Location:** Hyderabad, India  
+**Experience:** 1–2 years
+
+### Job Description
+We are looking for a skilled Frontend Developer with experience building responsive and scalable web applications using React.js.
+
+### Must-Have Skills
+- 1–2 years of frontend development experience.
+- Strong knowledge of JavaScript and TypeScript.
+- Hands-on experience with React.js.
+- Experience with Redux Toolkit for state management.
+- Good understanding of HTML5, CSS3, and Tailwind CSS.
+- Experience integrating REST APIs.
+- Familiarity with Git and GitHub.
+
+### Nice-to-Have Skills
+- Experience with Next.js.
+- Knowledge of React Query.
+- Familiarity with Docker.
+- Experience with unit testing using Jest.
+
+### Responsibilities
+- Develop reusable React components.
+- Integrate frontend applications with backend APIs.
+- Optimize application performance.
+- Collaborate with UI/UX designers and backend developers.
